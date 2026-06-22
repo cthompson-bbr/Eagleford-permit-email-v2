@@ -1,0 +1,3 @@
+# Only the standard library is required for parsing and SMTP.
+# urllib (stdlib) handles the download, so there are no hard dependencies.
+# Listed here in case you switch to requests for retries/proxies.
